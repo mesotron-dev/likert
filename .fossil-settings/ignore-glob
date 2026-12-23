@@ -1,0 +1,16 @@
+*.test
+*.test.exe
+__debug_bin*
+*.out
+*.prof
+coverage.*
+go.work
+go.work.sum
+tags
+*.swp
+*.swo
+*~
+.DS_Store
+*/*.DS_Store
+.vscode/*
+.idea/*
